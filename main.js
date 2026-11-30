@@ -108,6 +108,18 @@ function initSections() {
             }
         });
     });
+
+    // Stat cards that link to a section: expand it if collapsed, then scroll to it
+    document.querySelectorAll(".stat-link[data-section]").forEach(link => {
+        link.addEventListener("click", (event) => {
+            const section = document.getElementById(link.dataset.section);
+            if (!section) return;
+            event.preventDefault();
+            if (section.classList.contains("collapsed")) toggleSection(section.id);
+            section.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
+            history.replaceState(null, "", `#${section.id}`);
+        });
+    });
 }
 
 function toggleSection(id) {

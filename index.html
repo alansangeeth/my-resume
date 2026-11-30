@@ -57,7 +57,7 @@
                 { "@type": "CollegeOrUniversity", "name": "Jaya Engineering College" },
                 { "@type": "Organization", "name": "Syncfusion Software Private Ltd." }
             ],
-            "knowsAbout": [".NET", "ASP.NET Core", "C#", "Angular", "Blazor", "TypeScript", "AWS Serverless", "AI Agents", "Model Context Protocol (MCP)", "UI Component Libraries"],
+            "knowsAbout": [".NET", "ASP.NET Core", "C#", "Angular", "Blazor", "TypeScript", "AWS Serverless", "AI Agents", "Model Context Protocol (MCP)", "UI Component Libraries", "AI-Assisted Development", "Android (Kotlin, Jetpack Compose)"],
             "sameAs": [
                 "https://github.com/alansangeeth",
                 "https://www.syncfusion.com/blogs/author/alans"
@@ -127,10 +127,10 @@
                     <span class="stat-num" data-count="13" data-suffix="+">13+</span>
                     <span class="stat-label">Years of experience</span>
                 </div>
-                <div class="stat reveal">
-                    <span class="stat-num" data-count="50" data-suffix="%">50%</span>
-                    <span class="stat-label">Faster Blazor rendering</span>
-                </div>
+                <a class="stat stat-link reveal" href="#projects" data-section="projects">
+                    <span class="stat-num" data-count="3">3</span>
+                    <span class="stat-label">Android apps vibe-coded</span>
+                </a>
                 <div class="stat reveal">
                     <span class="stat-num" data-count="3">3</span>
                     <span class="stat-label">AI dev tools built (agents + MCP)</span>
@@ -161,7 +161,8 @@
                                 <strong class="hl">Angular and .NET Core</strong>.
                                 Expertise in bridging legacy ASP.NET systems with cloud-native <strong class="hl">AWS
                                 serverless</strong> architectures and developing scalable UI frameworks for enterprise
-                                applications.
+                                applications. Outside work, I build and ship Android apps on Google Play through
+                                <strong class="hl">AI-assisted development</strong> with Claude Code.
                             </p>
                         </div>
                     </div>
@@ -200,6 +201,12 @@
                                 <strong><svg class="i" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>Database &amp; Cloud</strong>
                                 <div class="chips">
                                     <span class="chip">MSSQL</span><span class="chip">PostgreSQL</span><span class="chip">NoSQL</span><span class="chip">Azure App Services</span><span class="chip">Azure Boards</span>
+                                </div>
+                            </div>
+                            <div class="card skill-category reveal">
+                                <strong><svg class="i" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>AI-Assisted Mobile</strong>
+                                <div class="chips">
+                                    <span class="chip">Claude Code</span><span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Room</span><span class="chip">Google Drive API</span><span class="chip">Play Billing</span><span class="chip">Firebase</span>
                                 </div>
                             </div>
                         </div>
@@ -299,6 +306,95 @@
                                         <li>Directly addressed enterprise customer technical queries and requirements.</li>
                                     </ul>
                                     <a href="experience-engineer.html" class="read-more no-print">Read more
+                                        <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                                </article>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="section">
+                <h2 class="section-title reveal">
+                    <span class="section-icon"><svg class="i" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+                    <span>Side Projects: Android Apps</span>
+                    <span class="rule"></span>
+                    <span class="chevron" aria-hidden="true"></span>
+                </h2>
+                <div class="section-body">
+                    <div class="section-inner">
+                        <div class="card summary-card reveal">
+                            <p>
+                                I'm not an Android developer by trade. I built and shipped these three apps myself as an
+                                <strong class="hl">AI-assisted ("vibe") coder</strong>, working with Claude Code. I set the product
+                                direction, architecture, privacy model and testing, and released them on
+                                <strong class="hl">Google Play</strong>. All three use Kotlin, Jetpack Compose (Material 3), Room and WorkManager.
+                            </p>
+                        </div>
+                        <ol class="timeline">
+                            <li class="timeline-item reveal">
+                                <span class="timeline-dot" aria-hidden="true"></span>
+                                <article class="card experience-item">
+                                    <div class="item-header">
+                                        <h3>Expense Tracker</h3>
+                                        <span class="badge">2026 · Live on Google Play</span>
+                                    </div>
+                                    <div class="item-sub">Offline-first personal finance app (v6.33)</div>
+                                    <ul>
+                                        <li>Tracks expenses, income, transfers, accounts, budgets, bills, tags, invoices and warranties, with
+                                            charts, reminders and home-screen widgets.</li>
+                                        <li>Bank SMS reader that turns bank and card alerts into records automatically.</li>
+                                        <li>Premium subscription through Google Play Billing; backups go to the user's own Google Drive
+                                            (Drive REST API, <code>drive.file</code> scope) on a daily WorkManager schedule.</li>
+                                        <li>A browser-only web reports page, plus a remote <strong>MCP server</strong> that lets Claude,
+                                            ChatGPT and Gemini answer questions about the user's spending from their Drive backups.</li>
+                                    </ul>
+                                    <a href="https://play.google.com/store/apps/details?id=com.alansangeeth.expensestracker" target="_blank" rel="noopener" class="read-more no-print">View on Google Play
+                                        <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                                </article>
+                            </li>
+
+                            <li class="timeline-item reveal">
+                                <span class="timeline-dot" aria-hidden="true"></span>
+                                <article class="card experience-item">
+                                    <div class="item-header">
+                                        <h3>StaffDiary</h3>
+                                        <span class="badge">2026 · Live on Google Play</span>
+                                    </div>
+                                    <div class="item-sub">Attendance &amp; salary tracking for household staff (v1.6)</div>
+                                    <ul>
+                                        <li>Tracks attendance and pay for maids, cooks, drivers and shop helpers, on monthly or daily wages,
+                                            with half or partial days, paid leave and carried-forward advances.</li>
+                                        <li>Pay rules handle partial days, paid leave and advances, and are rounded once on the month's total,
+                                            so a full month always pays exactly the salary.</li>
+                                        <li>Shareable PDF salary slips, salary-day reminders and optional backup.</li>
+                                        <li>Earns through a Play Billing subscription (with a 7-day trial), AdMob banner and rewarded ads, and
+                                            a UMP consent flow.</li>
+                                    </ul>
+                                    <a href="https://play.google.com/store/apps/details?id=com.alansangeeth.staffbook" target="_blank" rel="noopener" class="read-more no-print">View on Google Play
+                                        <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                                </article>
+                            </li>
+
+                            <li class="timeline-item reveal">
+                                <span class="timeline-dot" aria-hidden="true"></span>
+                                <article class="card experience-item">
+                                    <div class="item-header">
+                                        <h3>Evenfold</h3>
+                                        <span class="badge">2026</span>
+                                    </div>
+                                    <div class="item-sub">Serverless bill-splitting app for friends, flatmates and family</div>
+                                    <ul>
+                                        <li>Splits expenses with several payers, split equally, by exact amounts, by percentage or by shares,
+                                            with balances in more than one currency and suggested settle-up payments.</li>
+                                        <li>No backend database: each phone writes to its own operation log in its owner's Google
+                                            Drive, and a CRDT-style merge (hybrid logical clocks, latest write wins) brings every device
+                                            to the same state.</li>
+                                        <li>Logs are sealed end to end with AES-256-GCM, using a per-group key shared only inside invite links;
+                                            Firebase Cloud Messaging sends push notifications.</li>
+                                        <li>Includes a companion web app for iPhone and desktop, and Excel/CSV export and import.</li>
+                                    </ul>
+                                    <a href="https://play.google.com/store/apps/details?id=com.alansangeeth.evenfold" target="_blank" rel="noopener" class="read-more no-print">View on Google Play
                                         <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
                                 </article>
                             </li>
